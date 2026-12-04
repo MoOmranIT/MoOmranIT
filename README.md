@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad 👋
+# Hi, I'm Mohmmad 👋
 Software Engineer building bilingual Arabic / English web apps.
 ## What I do
 - Bilingual websites and marketing sites — Arabic / English, RTL included
